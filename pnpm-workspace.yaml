@@ -103,7 +103,7 @@ catalogs:
     '@types/xml2js': '=0.4.14'
     '@urql/core': '=6.0.3'
     '@vitejs/plugin-react-swc': '=4.2.3'
-    'adm-zip': '=0.6.0'
+    'adm-zip': '=0.6.1'
     'ag-charts-community': '=14.0.1'
     'ag-charts-react': '=14.0.1'
     'antd': '=5.23.1'

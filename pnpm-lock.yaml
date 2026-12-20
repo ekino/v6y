@@ -155,8 +155,8 @@ catalogs:
       specifier: '=4.2.3'
       version: 4.2.3
     adm-zip:
-      specifier: '=0.6.0'
-      version: 0.6.0
+      specifier: '=0.6.1'
+      version: 0.6.1
     ag-charts-community:
       specifier: '=14.0.1'
       version: 14.0.1
@@ -1277,7 +1277,7 @@ importers:
         version: 1.0.2
       adm-zip:
         specifier: 'catalog:'
-        version: 0.6.0
+        version: 0.6.1
       axios:
         specifier: 'catalog:'
         version: 1.20.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
@@ -5360,8 +5360,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  adm-zip@0.6.0:
-    resolution: {integrity: sha512-XleryMhbuksdKtofnWZ9Sk+4CUTbms4Mb/EU32SZwToAyZ5RgVos/ki8n+yr0LWHOGKuakbXTuuYNHLQjhddgg==}
+  adm-zip@0.6.1:
+    resolution: {integrity: sha512-Xwrja8nx9e5o2N1my4DsKCeKpdrnACyr1wtbPxBDgGzKzKyE9kRtBFA8mWldI+RVlD7CBZNWY/wQ2+ydwOR6kQ==}
     engines: {node: '>=14.0'}
 
   after@0.8.2:
@@ -14550,7 +14550,7 @@ snapshots:
 
   acorn@8.17.0: {}
 
-  adm-zip@0.6.0: {}
+  adm-zip@0.6.1: {}
 
   after@0.8.2: {}
 
