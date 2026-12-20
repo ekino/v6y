@@ -478,6 +478,7 @@ overrides:
   prisma>mysql2: 3.23.1
   '@nestjs/platform-express>multer': 2.5.0
   '@nestjs/graphql>ws': 8.21.0
+  '@nestjs/graphql>lodash': 4.18.1
   '@ant-design/pro-layout>path-to-regexp': 8.4.0
   get-uri>basic-ftp: 6.2.1
 
@@ -7958,9 +7959,6 @@ packages:
   lodash.sortby@4.7.0:
     resolution: {integrity: sha512-HDWXG8isMntAyRF5vZ7xKuEvOhT4AhlRt/3czTSjvGUxjYCBVRQY48ViDHyfYz9VIoBkW4TMGQNapx+l3RUwdA==}
 
-  lodash@4.17.23:
-    resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
-
   lodash@4.18.1:
     resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
@@ -12007,7 +12005,7 @@ snapshots:
       graphql: 17.0.2
       graphql-tag: 2.12.6(graphql@17.0.2)
       graphql-ws: 6.0.7(graphql@17.0.2)(ws@8.21.0)
-      lodash: 4.17.23
+      lodash: 4.18.1
       normalize-path: 3.0.0
       reflect-metadata: 0.2.2
       subscriptions-transport-ws: 0.11.0(graphql@17.0.2)
@@ -17324,8 +17322,6 @@ snapshots:
   lodash.once@4.1.1: {}
 
   lodash.sortby@4.7.0: {}
-
-  lodash@4.17.23: {}
 
   lodash@4.18.1: {}
 

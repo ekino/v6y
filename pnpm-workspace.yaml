@@ -48,6 +48,9 @@ overrides:
   'prisma>mysql2': '3.23.1'
   '@nestjs/platform-express>multer': '2.5.0'
   '@nestjs/graphql>ws': '8.21.0'
+  # @nestjs/graphql pins lodash 4.17.23; GHSA-f23m-r3pf-42rh is only fixed in
+  # 4.18.1, the version the catalog already uses everywhere else.
+  '@nestjs/graphql>lodash': '4.18.1'
   '@ant-design/pro-layout>path-to-regexp': '8.4.0'
   # Cross-major on purpose: basic-ftp 5.x has no fix (GHSA-c475-qrg2-pj4r is fixed
   # in 6.2.1). get-uri 6.0.5 asks for ^5.0.2 but only calls Client.access, lastMod,
