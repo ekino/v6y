@@ -284,8 +284,8 @@ catalogs:
       specifier: '=4.2.1'
       version: 4.2.1
     nodemailer:
-      specifier: '=9.1.1'
-      version: 9.1.1
+      specifier: '=10.1.4'
+      version: 10.1.4
     nx:
       specifier: 23.2.1
       version: 23.2.1
@@ -1392,7 +1392,7 @@ importers:
         version: link:../core-logic
       nodemailer:
         specifier: 'catalog:'
-        version: 9.1.1
+        version: 10.1.4
       reflect-metadata:
         specifier: 'catalog:'
         version: 0.2.2
@@ -8432,9 +8432,9 @@ packages:
     resolution: {integrity: sha512-71kFFjYaSshDTA8/a2HiTYPLdASWjLJxUyJxGE+ffxU+KhxSBtM9kiLUX+R2yooFdSFKMFpi4n3PFtDy6qXv8A==}
     engines: {node: '>=18'}
 
-  nodemailer@9.1.1:
-    resolution: {integrity: sha512-izw9mVKFix6YSnC9eLgV6g1opl9DUlRio9ZNcq+Wu9Ujn2UwF+8Nl0B8nz22kEC+CTZCvinkxwJ0DeFbb6NwcQ==}
-    engines: {node: '>=6.0.0'}
+  nodemailer@10.1.4:
+    resolution: {integrity: sha512-EsMnOR2oRv4LGnWvHgcVYkkQ4O2j8KO4WTw6l+PHR4sOXo8SAgIraxtEnGDmotjbhv0hDsu3IuDIFZm8iXwO4A==}
+    engines: {node: '>=20.0.0'}
 
   normalize-package-data@6.0.2:
     resolution: {integrity: sha512-V6gygoYb/5EmNI+MEGrWkC+e6+Rr7mTmfHrxDbLzxQogBkgzo76rkok0Am6thgSF7Mv2nLOajAJj5vDJZEFn7g==}
@@ -17848,7 +17848,7 @@ snapshots:
     dependencies:
       '@babel/parser': 7.29.7
 
-  nodemailer@9.1.1: {}
+  nodemailer@10.1.4: {}
 
   normalize-package-data@6.0.2:
     dependencies:
