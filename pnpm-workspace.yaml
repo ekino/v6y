@@ -39,6 +39,11 @@ overrides:
   'express-status-monitor>axios': '0.34.0'
   # nx pins axios 1.18.1 exactly; fixed in 1.20.0.
   'nx>axios': '1.20.0'
+  # express-status-monitor -> socket.io 2.5.1 (last 2.x) -> engine.io ~3.6.0.
+  # engine.io 3.6.3 backports both DoS fixes (GHSA-c8pq-854x-25q2: maxBufferedChunks
+  # cap; GHSA-v775-f652-7rv6: error handler on upgraded sockets) to the 3.x line.
+  # The advisories only list 6.6.12/6.6.13 as fixed, so scanners keep flagging 3.6.3.
+  'socket.io>engine.io': '3.6.3'
   # Critical advisories, fixed in these releases. Every dependent already allows
   # them (^4.7.7, ~2.0.7, ^2.0.7): the override keeps the lockfile above the fix.
   handlebars: '4.7.10'

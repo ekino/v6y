@@ -473,6 +473,7 @@ overrides:
   '@urql/core': 6.0.3
   express-status-monitor>axios: 0.34.0
   nx>axios: 1.20.0
+  socket.io>engine.io: 3.6.3
   handlebars: 4.7.10
   proxy-addr: 2.0.8
   prisma>mysql2: 3.23.1
@@ -6499,8 +6500,8 @@ packages:
   engine.io-parser@2.2.1:
     resolution: {integrity: sha512-x+dN/fBH8Ro8TFwJ+rkB2AmuVw9Yu2mockR/p3W8f8YtExwFgDvBDi0GWyb4ZLkpahtDGZgtr3zLovanJghPqg==}
 
-  engine.io@3.6.2:
-    resolution: {integrity: sha512-C4JjGQZLY3kWlIDx0BQNKizbrfpb7NahxDztGdN5jrPK2ghmXiNDN+E/t0JzDeNRZxPVaszxEng42Pmj27X/0w==}
+  engine.io@3.6.3:
+    resolution: {integrity: sha512-C0QNbVixOcPDHW5moQOJubTxAQRVtMBU9vFOYH/C1CZqP8ST31EdN5X0xjbjJWepM1DsO7OMhu9rIbS+fm7EKA==}
     engines: {node: '>=8.0.0'}
 
   enhanced-resolve@5.24.3:
@@ -10645,6 +10646,18 @@ packages:
 
   ws@7.5.13:
     resolution: {integrity: sha512-rsKI6xDBFVf4r/x8XyChGK04QR/XHroxs/jUcoWvtEZM8TPU/X/uIY9B1CsSzYws9ZJb/6bbBu7dPhFW00CAoA==}
+    engines: {node: '>=8.3.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: ^5.0.2
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
+  ws@7.5.16:
+    resolution: {integrity: sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -15682,14 +15695,14 @@ snapshots:
       blob: 0.0.5
       has-binary2: 1.0.3
 
-  engine.io@3.6.2(supports-color@7.2.0):
+  engine.io@3.6.3(supports-color@7.2.0):
     dependencies:
       accepts: 1.3.8
       base64id: 2.0.0
       cookie: 0.4.2
       debug: 4.1.1(supports-color@7.2.0)
       engine.io-parser: 2.2.1
-      ws: 7.5.13
+      ws: 7.5.16
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -19639,7 +19652,7 @@ snapshots:
   socket.io@2.5.1(supports-color@7.2.0):
     dependencies:
       debug: 4.1.1(supports-color@7.2.0)
-      engine.io: 3.6.2(supports-color@7.2.0)
+      engine.io: 3.6.3(supports-color@7.2.0)
       has-binary2: 1.0.3
       socket.io-adapter: 1.1.2
       socket.io-client: 2.5.0(supports-color@7.2.0)
@@ -20591,6 +20604,8 @@ snapshots:
       signal-exit: 4.1.0
 
   ws@7.5.13: {}
+
+  ws@7.5.16: {}
 
   ws@8.21.0: {}
 
