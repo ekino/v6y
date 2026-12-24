@@ -181,7 +181,7 @@ catalogs:
     'winston': '=3.17.0'
     'winston-daily-rotate-file': '=5.0.0'
     'xml2js': '=0.6.2'
-    'zod': '=4.3.6'
+    'zod': '=4.6.6'
 
   react19:
     '@types/react': '=19.2.17'
