@@ -39,6 +39,11 @@ overrides:
   'express-status-monitor>axios': '0.34.0'
   # nx pins axios 1.18.1 exactly; fixed in 1.20.0.
   'nx>axios': '1.20.0'
+  # express-status-monitor -> socket.io 2.5.1 (last 2.x) -> engine.io ~3.6.0.
+  # engine.io 3.6.3 backports both DoS fixes (GHSA-c8pq-854x-25q2: maxBufferedChunks
+  # cap; GHSA-v775-f652-7rv6: error handler on upgraded sockets) to the 3.x line.
+  # The advisories only list 6.6.12/6.6.13 as fixed, so scanners keep flagging 3.6.3.
+  'socket.io>engine.io': '3.6.3'
   # Critical advisories, fixed in these releases. Every dependent already allows
   # them (^4.7.7, ~2.0.7, ^2.0.7): the override keeps the lockfile above the fix.
   handlebars: '4.7.10'
@@ -48,6 +53,9 @@ overrides:
   'prisma>mysql2': '3.23.1'
   '@nestjs/platform-express>multer': '2.5.0'
   '@nestjs/graphql>ws': '8.21.0'
+  # @nestjs/graphql pins lodash 4.17.23; GHSA-f23m-r3pf-42rh is only fixed in
+  # 4.18.1, the version the catalog already uses everywhere else.
+  '@nestjs/graphql>lodash': '4.18.1'
   '@ant-design/pro-layout>path-to-regexp': '8.4.0'
   # Cross-major on purpose: basic-ftp 5.x has no fix (GHSA-c475-qrg2-pj4r is fixed
   # in 6.2.1). get-uri 6.0.5 asks for ^5.0.2 but only calls Client.access, lastMod,
@@ -103,7 +111,7 @@ catalogs:
     '@types/xml2js': '=0.4.14'
     '@urql/core': '=6.0.3'
     '@vitejs/plugin-react-swc': '=4.2.3'
-    'adm-zip': '=0.6.0'
+    'adm-zip': '=0.6.1'
     'ag-charts-community': '=14.0.1'
     'ag-charts-react': '=14.0.1'
     'antd': '=5.23.1'
@@ -146,7 +154,7 @@ catalogs:
     'madge': '=8.0.0'
     'next-themes': '=0.4.6'
     'node-cron': '=4.2.1'
-    'nodemailer': '=9.1.1'
+    'nodemailer': '=10.1.4'
     'nx': '23.2.1'
     'package-manager-detector': '=1.2.0'
     'passport': '=0.7.0'
@@ -168,12 +176,12 @@ catalogs:
     'typescript': '=6.0.3'
     'typhonjs-escomplex': '=0.1.0'
     'unixify': '=1.0.0'
-    'vite': '=8.2.2'
+    'vite': '=8.2.6'
     'vite-bundle-visualizer': '=1.2.1'
     'winston': '=3.17.0'
     'winston-daily-rotate-file': '=5.0.0'
     'xml2js': '=0.6.2'
-    'zod': '=4.3.6'
+    'zod': '=4.6.6'
 
   react19:
     '@types/react': '=19.2.17'
